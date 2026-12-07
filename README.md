@@ -119,7 +119,7 @@ If you use GAVEL in your research, please cite:
 
 ## License
 
-GAVEL Studio is released under the license in [LICENSE](LICENSE).
+GAVEL Studio is released under the MIT License; see [LICENSE](LICENSE).
 
 ## Contributors
 
